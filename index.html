@@ -1,0 +1,91 @@
+# web-intro-lab-6.1
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor 1: Menu Chung 3 Trang</title>
+  <style>
+    /* TODO: Thêm CSS nội bộ để định hình menu nằm ngang đẹp mắt và dễ nhìn */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    
+    /* Định dạng thanh điều hướng chung */
+    .main-nav {
+      background-color: #1e3a8a; /* Màu xanh nền công nghệ */
+      padding: 0 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    /* Cấu trúc danh sách menu */
+    .menu-list {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex; /* Sắp xếp các mục menu nằm ngang */
+    }
+    
+    .menu-item {
+      margin: 0;
+    }
+    
+    /* Thiết kế các thẻ liên kết a bên trong menu */
+    .menu-link {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+    
+    /* Hiệu ứng đổi màu nền khi di chuột qua danh mục */
+    .menu-link:hover {
+      background-color: #1d4ed8;
+    }
+    
+    /* Phân vùng nội dung trang */
+    .content-container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <ul class="menu-list">
+      <li class="menu-item">
+        <a href="index.html" class="menu-link">Trang Chủ</a>
+      </li>
+      <li class="menu-item">
+        <a href="gioi-thieu.html" class="menu-link">Giới Thiệu</a>
+      </li>
+      <li class="menu-item">
+        <a href="lien-he.html" class="menu-link">Liên Hệ</a>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="content-container">
+    <h2>Chào mừng bạn đến với mô hình Website Đa Trang</h2>
+    <p>Thanh menu phía trên là cấu trúc điều hướng chung được nhúng đồng nhất ở cả 3 tệp tệp tin <code>index.html</code>, <code>gioi-thieu.html</code>, và <code>lien-he.html</code>.</p>
+    <p>Khi bạn triển khai thực tế trên thư mục máy tính hoặc GitHub cá nhân, việc bấm vào từng mục trên menu sẽ giúp trình duyệt chuyển đổi qua lại giữa các trang một cách mượt mà nhờ vào đường dẫn liên kết tương đối chuẩn xác.</p>
+  </main>
+
+  <script>
+    // Mã JavaScript có thể bổ sung tại đây để tự động thêm class "active" làm nổi bật trang hiện tại.
+  </script>
+
+</body>
+</html>
